@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice - GeoTutor</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-content">
+                <div class="header-left">
+                    <h1>📝 GeoTutor Practice</h1>
+                </div>
+                <div class="header-buttons">
+                    <button id="reset-test-btn" class="btn btn-warning">🔄 Reset Test</button>
+                    <a href="/" class="btn btn-secondary">← Back to Home</a>
+                </div>
+            </div>
+        </header>
+
+        <!-- Progress Bar -->
+        <div class="progress-bar-container">
+            <div class="progress-info">
+                <span id="score-display">Score: 0%</span>
+                <span id="attempts-display">Problems: 0</span>
+                
+            </div>
+        </div>
+
+        <main class="practice-container">
+            <!-- Left Panel: Controls and Statistics -->
+            <div class="left-panel">
+                <!-- Shape Selection -->
+                <div class="control-section">
+                    <h3>Select Shape</h3>
+                    <div class="control-group">
+                        <select id="shape-select" class="select-input">
+                            <option value="">-- Loading shapes --</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Difficulty Selection -->
+                <div class="control-section">
+                    <h3>Difficulty Level</h3>
+                    <div class="control-group">
+                        <select id="difficulty-select" class="select-input">
+                            <option value="Beginner">Beginner (Whole Numbers)</option>
+                            <option value="Intermediate">Intermediate (Decimals)</option>
+                            <option value="Advanced">Advanced (Reverse Problems)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Generate Problem Button -->
+                <div class="control-section">
+                    <button id="new-problem-btn" class="btn btn-primary btn-large">
+                        🎲 New Problem
+                    </button>
+                </div>
+
+                <!-- Problem Text -->
+                <div id="problem-section" class="problem-section" style="display: none;">
+                    <h3>Problem</h3>
+                    <div id="problem-text" class="problem-text"></div>
+                </div>
+
+                <!-- Session Statistics -->
+                <div class="stats-section">
+                    <h3>Session Statistics</h3>
+                    <div id="stats-content" class="stats-content">
+                        <div class="stat-item">
+                            <span class="stat-label">Total Attempts:</span>
+                            <span id="stat-total" class="stat-value">0</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Correct:</span>
+                            <span id="stat-correct" class="stat-value">0</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Hints Used:</span>
+                            <span id="stat-hints" class="stat-value">0</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Panel: Canvas and Interaction -->
+            <div class="right-panel">
+                <!-- Large Canvas for shape visualization -->
+                <div class="canvas-container-large">
+                    <canvas id="shape-canvas" width="600" height="400"></canvas>
+                </div>
+
+                <!-- Answer Input Section -->
+                <div id="answer-section" class="answer-section" style="display: none;">
+                    <label for="answer-input">Your Answer:</label>
+                    <div class="answer-input-group">
+                        <input type="number" 
+                               id="answer-input" 
+                               class="answer-input" 
+                               placeholder="Enter your answer"
+                               step="0.01">
+                        <button id="submit-btn" class="btn btn-success">✓ Submit Answer</button>
+                    </div>
+                </div>
+
+                <!-- Action Buttons -->
+                <div id="action-buttons" class="action-buttons" style="display: none;">
+                    <button id="hint-btn" class="btn btn-hint">💡 Get Hint</button>
+                    <button id="formula-btn" class="btn btn-info">📐 Show Formula</button>
+                </div>
+
+                <!-- Feedback Section -->
+                <div id="feedback-section" class="feedback-section" style="display: none;">
+                    <h3>Feedback</h3>
+                    <div id="feedback-content" class="feedback-content"></div>
+                </div>
+
+                <!-- Hint Display -->
+                <div id="hint-section" class="hint-section" style="display: none;">
+                    <h3>Hint</h3>
+                    <div id="hint-container" class="hint-container">
+                        <div id="hint-content"></div>
+                        <div id="hint-source" class="hint-source"></div>
+                    </div>
+                </div>
+
+                <!-- Formula Display -->
+                <div id="formula-section" class="formula-section" style="display: none;">
+                    <h3>Formula</h3>
+                    <div id="formula-content" class="formula-content"></div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>                       ⬛ ⚪ 🔷🔺📐 🧮 🧠 ✏️</p>
+        </footer>
+    </div>
+
+    <!-- Scripts -->
+    <script src="{{ url_for('static', filename='js/shape_renderer.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

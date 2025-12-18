@@ -1,0 +1,2350 @@
+<?xml version="1.0"?>
+
+
+<!DOCTYPE Ontology [
+    <!ENTITY xsd "http://www.w3.org/2001/XMLSchema#" >
+    <!ENTITY xml "http://www.w3.org/XML/1998/namespace" >
+    <!ENTITY rdfs "http://www.w3.org/2000/01/rdf-schema#" >
+    <!ENTITY rdf "http://www.w3.org/1999/02/22-rdf-syntax-ns#" >
+]>
+
+
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="http://www.semanticweb.org/rivin/ontologies/2025/10/untitled-ontology-3"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     ontologyIRI="http://www.semanticweb.org/rivin/ontologies/2025/10/untitled-ontology-3">
+    <Prefix name="" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Declaration>
+        <Class IRI="#Advanced"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Beginner"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Circle"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DifficultyLevel"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Formula"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#GeometricShape"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Intermediate"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#LearningConcept"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Parallelogram"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Problem"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Rectangle"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Rhombus"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Square"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Trapezoid"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Triangle"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasDifficultyLevel"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasFormula"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#involvesShape"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#teachesConcept"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#description"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#formulaExpression"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hintText"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#numberOfDimensions"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#shapeName"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#AdvancedLevel"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#BeginnerLevel"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#CircleFormula"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#CircleShape"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#FormulaApplication"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#FormulaRecall"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#IntermediateLevel"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#ParallelogramFormula"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#ParallelogramShape"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#RectangleFormula"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#RectangleShape"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#RhombusFormula"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#RhombusShape"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#ShapeIdentification"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#TrapezoidFormula"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#TrapezoidShape"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#TriangleFormula"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#TriangleShape"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Hint"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#TriangleHint"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#CircleHint"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#RectangleHint"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ParallelogramHint"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#TrapezoidHint"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#RhombusHint"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Misconception"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ForgotHalfFactor"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#WrongOperation"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#UsedDiameterInsteadOfRadius"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ForgotPi"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#CalculatedPerimeter"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hintLevel"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#forProblemType"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#isErrorSpecific"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#errorPattern"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#feedbackMessage"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#errorType"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#forShape"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Triangle_Direct_Hint_Level1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Triangle_Direct_Hint_Level2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Triangle_Direct_Hint_Level3"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Triangle_Direct_Hint_Level4"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Triangle_Error_ForgotHalf"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Triangle_Reverse_Hint_Level1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Triangle_Reverse_Hint_Level2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Triangle_Reverse_Hint_Level3"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Triangle_Reverse_Hint_Level4"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Circle_Direct_Hint_Level1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Circle_Direct_Hint_Level2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Circle_Direct_Hint_Level3"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Circle_Direct_Hint_Level4"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Circle_Error_ForgotPi"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Circle_Error_UsedDiameter"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Circle_Reverse_Hint_Level1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Circle_Reverse_Hint_Level2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Circle_Reverse_Hint_Level3"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Circle_Reverse_Hint_Level4"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Rectangle_Direct_Hint_Level1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Rectangle_Direct_Hint_Level2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Rectangle_Direct_Hint_Level3"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Rectangle_Direct_Hint_Level4"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Rectangle_Error_AddedInstead"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Rectangle_Reverse_Hint_Level1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Rectangle_Reverse_Hint_Level2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Rectangle_Reverse_Hint_Level3"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Rectangle_Reverse_Hint_Level4"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Parallelogram_Direct_Hint_Level1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Parallelogram_Direct_Hint_Level2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Parallelogram_Direct_Hint_Level3"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Parallelogram_Direct_Hint_Level4"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Parallelogram_Reverse_Hint_Level1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Parallelogram_Reverse_Hint_Level2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Parallelogram_Reverse_Hint_Level3"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Parallelogram_Reverse_Hint_Level4"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Trapezoid_Direct_Hint_Level1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Trapezoid_Direct_Hint_Level2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Trapezoid_Direct_Hint_Level3"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Trapezoid_Direct_Hint_Level4"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Trapezoid_Error_ForgotHalf"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Trapezoid_Reverse_Hint_Level1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Trapezoid_Reverse_Hint_Level2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Trapezoid_Reverse_Hint_Level3"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Trapezoid_Reverse_Hint_Level4"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Rhombus_Direct_Hint_Level1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Rhombus_Direct_Hint_Level2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Rhombus_Direct_Hint_Level3"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Rhombus_Direct_Hint_Level4"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Rhombus_Error_ForgotHalf"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Rhombus_Reverse_Hint_Level1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Rhombus_Reverse_Hint_Level2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Rhombus_Reverse_Hint_Level3"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Rhombus_Reverse_Hint_Level4"/>
+    </Declaration>
+    <SubClassOf>
+        <Class IRI="#Advanced"/>
+        <Class IRI="#DifficultyLevel"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Beginner"/>
+        <Class IRI="#DifficultyLevel"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Circle"/>
+        <Class IRI="#GeometricShape"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Intermediate"/>
+        <Class IRI="#DifficultyLevel"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Parallelogram"/>
+        <Class IRI="#GeometricShape"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Rectangle"/>
+        <Class IRI="#GeometricShape"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Rhombus"/>
+        <Class IRI="#GeometricShape"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Square"/>
+        <Class IRI="#Rectangle"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Trapezoid"/>
+        <Class IRI="#GeometricShape"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Triangle"/>
+        <Class IRI="#GeometricShape"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#TriangleHint"/>
+        <Class IRI="#Hint"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#CircleHint"/>
+        <Class IRI="#Hint"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#RectangleHint"/>
+        <Class IRI="#Hint"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ParallelogramHint"/>
+        <Class IRI="#Hint"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#TrapezoidHint"/>
+        <Class IRI="#Hint"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#RhombusHint"/>
+        <Class IRI="#Hint"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ForgotHalfFactor"/>
+        <Class IRI="#Misconception"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#WrongOperation"/>
+        <Class IRI="#Misconception"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#UsedDiameterInsteadOfRadius"/>
+        <Class IRI="#Misconception"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ForgotPi"/>
+        <Class IRI="#Misconception"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#CalculatedPerimeter"/>
+        <Class IRI="#Misconception"/>
+    </SubClassOf>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasFormula"/>
+        <NamedIndividual IRI="#CircleShape"/>
+        <NamedIndividual IRI="#CircleFormula"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasFormula"/>
+        <NamedIndividual IRI="#ParallelogramShape"/>
+        <NamedIndividual IRI="#ParallelogramFormula"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasFormula"/>
+        <NamedIndividual IRI="#RectangleShape"/>
+        <NamedIndividual IRI="#RectangleFormula"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasFormula"/>
+        <NamedIndividual IRI="#RhombusShape"/>
+        <NamedIndividual IRI="#RhombusFormula"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasFormula"/>
+        <NamedIndividual IRI="#TrapezoidShape"/>
+        <NamedIndividual IRI="#TrapezoidFormula"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasFormula"/>
+        <NamedIndividual IRI="#TriangleShape"/>
+        <NamedIndividual IRI="#TriangleFormula"/>
+    </ObjectPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#description"/>
+        <NamedIndividual IRI="#AdvancedLevel"/>
+        <Literal datatypeIRI="&rdf;PlainLiteral">Complex problems requiring multiple steps</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#description"/>
+        <NamedIndividual IRI="#BeginnerLevel"/>
+        <Literal datatypeIRI="&rdf;PlainLiteral">Basic problems with whole numbers</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#description"/>
+        <NamedIndividual IRI="#CircleFormula"/>
+        <Literal datatypeIRI="&rdf;PlainLiteral">Formula to calculate circle area</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#formulaExpression"/>
+        <NamedIndividual IRI="#CircleFormula"/>
+        <Literal datatypeIRI="&rdf;PlainLiteral">Area = π × radius²</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#numberOfDimensions"/>
+        <NamedIndividual IRI="#CircleShape"/>
+        <Literal datatypeIRI="&rdf;PlainLiteral">1</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#shapeName"/>
+        <NamedIndividual IRI="#CircleShape"/>
+        <Literal datatypeIRI="&rdf;PlainLiteral">Circle</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#description"/>
+        <NamedIndividual IRI="#FormulaApplication"/>
+        <Literal datatypeIRI="&rdf;PlainLiteral">Ability to apply formulas correctly with given values</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#description"/>
+        <NamedIndividual IRI="#FormulaRecall"/>
+        <Literal datatypeIRI="&rdf;PlainLiteral">Ability to remember and recall area formulas</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#description"/>
+        <NamedIndividual IRI="#IntermediateLevel"/>
+        <Literal datatypeIRI="&rdf;PlainLiteral">Problems with decimals and fractions</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#description"/>
+        <NamedIndividual IRI="#ParallelogramFormula"/>
+        <Literal datatypeIRI="&rdf;PlainLiteral">Formula to calculate the area of a parallelogram using base and height</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#formulaExpression"/>
+        <NamedIndividual IRI="#ParallelogramFormula"/>
+        <Literal datatypeIRI="&rdf;PlainLiteral">Area = base × height</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#description"/>
+        <NamedIndividual IRI="#ParallelogramShape"/>
+        <Literal datatypeIRI="&rdf;PlainLiteral">A four-sided shape with opposite sides parallel requiring base and height measurements</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#numberOfDimensions"/>
+        <NamedIndividual IRI="#ParallelogramShape"/>
+        <Literal datatypeIRI="&rdf;PlainLiteral">2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#shapeName"/>
+        <NamedIndividual IRI="#ParallelogramShape"/>
+        <Literal datatypeIRI="&rdf;PlainLiteral">Parallelogram</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#description"/>
+        <NamedIndividual IRI="#RectangleFormula"/>
+        <Literal datatypeIRI="&rdf;PlainLiteral">Formula to calculate rectangle area</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#formulaExpression"/>
+        <NamedIndividual IRI="#RectangleFormula"/>
+        <Literal datatypeIRI="&rdf;PlainLiteral">Area = length × width</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#numberOfDimensions"/>
+        <NamedIndividual IRI="#RectangleShape"/>
+        <Literal datatypeIRI="&rdf;PlainLiteral">2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#shapeName"/>
+        <NamedIndividual IRI="#RectangleShape"/>
+        <Literal datatypeIRI="&rdf;PlainLiteral">Rectangle</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#description"/>
+        <NamedIndividual IRI="#RhombusFormula"/>
+        <Literal datatypeIRI="&rdf;PlainLiteral">Formula to calculate rhombus area using the two diagonals d1 and d2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#formulaExpression"/>
+        <NamedIndividual IRI="#RhombusFormula"/>
+        <Literal datatypeIRI="&rdf;PlainLiteral">Area = 0.5 × d1 × d2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#description"/>
+        <NamedIndividual IRI="#RhombusShape"/>
+        <Literal datatypeIRI="&rdf;PlainLiteral">A diamond-shaped quadrilateral with equal sides requiring two diagonal measurements</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#numberOfDimensions"/>
+        <NamedIndividual IRI="#RhombusShape"/>
+        <Literal datatypeIRI="&rdf;PlainLiteral">2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#shapeName"/>
+        <NamedIndividual IRI="#RhombusShape"/>
+        <Literal datatypeIRI="&rdf;PlainLiteral">Rhombus</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#description"/>
+        <NamedIndividual IRI="#ShapeIdentification"/>
+        <Literal datatypeIRI="&rdf;PlainLiteral">Ability to identify and classify geometric shapes</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#description"/>
+        <NamedIndividual IRI="#TrapezoidFormula"/>
+        <Literal datatypeIRI="&rdf;PlainLiteral">Formula to calculate trapezoid area where a and b are the lengths of parallel sides and height is perpendicular distance between them</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#formulaExpression"/>
+        <NamedIndividual IRI="#TrapezoidFormula"/>
+        <Literal datatypeIRI="&rdf;PlainLiteral">Area = 0.5 × (a + b) × height</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#description"/>
+        <NamedIndividual IRI="#TrapezoidShape"/>
+        <Literal datatypeIRI="&rdf;PlainLiteral">A quadrilateral with two parallel sides of different lengths requiring three measurements</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#numberOfDimensions"/>
+        <NamedIndividual IRI="#TrapezoidShape"/>
+        <Literal datatypeIRI="&rdf;PlainLiteral">3</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#shapeName"/>
+        <NamedIndividual IRI="#TrapezoidShape"/>
+        <Literal datatypeIRI="&rdf;PlainLiteral">Trapezoid</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#description"/>
+        <NamedIndividual IRI="#TriangleFormula"/>
+        <Literal datatypeIRI="&rdf;PlainLiteral">Formula to calculate the area of a triangle</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#formulaExpression"/>
+        <NamedIndividual IRI="#TriangleFormula"/>
+        <Literal datatypeIRI="&rdf;PlainLiteral">Area = 0.5 × base × height</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#numberOfDimensions"/>
+        <NamedIndividual IRI="#TriangleShape"/>
+        <Literal datatypeIRI="&rdf;PlainLiteral">2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#shapeName"/>
+        <NamedIndividual IRI="#TriangleShape"/>
+        <Literal datatypeIRI="&rdf;PlainLiteral">Triangle</Literal>
+    </DataPropertyAssertion>
+    <ClassAssertion>
+        <Class IRI="#TriangleHint"/>
+        <NamedIndividual IRI="#Triangle_Direct_Hint_Level1"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintText"/>
+        <NamedIndividual IRI="#Triangle_Direct_Hint_Level1"/>
+        <Literal>Look at the diagram. You have base and height. How does a triangle compare to a rectangle with the same measurements?</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintLevel"/>
+        <NamedIndividual IRI="#Triangle_Direct_Hint_Level1"/>
+        <Literal datatypeIRI="&xsd;integer">1</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forProblemType"/>
+        <NamedIndividual IRI="#Triangle_Direct_Hint_Level1"/>
+        <Literal>direct</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isErrorSpecific"/>
+        <NamedIndividual IRI="#Triangle_Direct_Hint_Level1"/>
+        <Literal datatypeIRI="&xsd;boolean">false</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forShape"/>
+        <NamedIndividual IRI="#Triangle_Direct_Hint_Level1"/>
+        <NamedIndividual IRI="#Triangle"/>
+    </ObjectPropertyAssertion>
+    <ClassAssertion>
+        <Class IRI="#TriangleHint"/>
+        <NamedIndividual IRI="#Triangle_Direct_Hint_Level2"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintText"/>
+        <NamedIndividual IRI="#Triangle_Direct_Hint_Level2"/>
+        <Literal>A triangle is exactly HALF of a rectangle! If you drew a rectangle with the same base and height, the triangle would fill exactly half of it. That&apos;s why we use ½ in the formula.</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintLevel"/>
+        <NamedIndividual IRI="#Triangle_Direct_Hint_Level2"/>
+        <Literal datatypeIRI="&xsd;integer">2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forProblemType"/>
+        <NamedIndividual IRI="#Triangle_Direct_Hint_Level2"/>
+        <Literal>direct</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isErrorSpecific"/>
+        <NamedIndividual IRI="#Triangle_Direct_Hint_Level2"/>
+        <Literal datatypeIRI="&xsd;boolean">false</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forShape"/>
+        <NamedIndividual IRI="#Triangle_Direct_Hint_Level2"/>
+        <NamedIndividual IRI="#Triangle"/>
+    </ObjectPropertyAssertion>
+    <ClassAssertion>
+        <Class IRI="#TriangleHint"/>
+        <NamedIndividual IRI="#Triangle_Direct_Hint_Level3"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintText"/>
+        <NamedIndividual IRI="#Triangle_Direct_Hint_Level3"/>
+        <Literal>Step 1: If this were a rectangle, multiply base × height. Step 2: Triangle is half that, so divide by 2.</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintLevel"/>
+        <NamedIndividual IRI="#Triangle_Direct_Hint_Level3"/>
+        <Literal datatypeIRI="&xsd;integer">3</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forProblemType"/>
+        <NamedIndividual IRI="#Triangle_Direct_Hint_Level3"/>
+        <Literal>direct</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isErrorSpecific"/>
+        <NamedIndividual IRI="#Triangle_Direct_Hint_Level3"/>
+        <Literal datatypeIRI="&xsd;boolean">false</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forShape"/>
+        <NamedIndividual IRI="#Triangle_Direct_Hint_Level3"/>
+        <NamedIndividual IRI="#Triangle"/>
+    </ObjectPropertyAssertion>
+    <ClassAssertion>
+        <Class IRI="#TriangleHint"/>
+        <NamedIndividual IRI="#Triangle_Direct_Hint_Level4"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintText"/>
+        <NamedIndividual IRI="#Triangle_Direct_Hint_Level4"/>
+        <Literal>Complete solution: Area = ½ × base × height.</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintLevel"/>
+        <NamedIndividual IRI="#Triangle_Direct_Hint_Level4"/>
+        <Literal datatypeIRI="&xsd;integer">4</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forProblemType"/>
+        <NamedIndividual IRI="#Triangle_Direct_Hint_Level4"/>
+        <Literal>direct</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isErrorSpecific"/>
+        <NamedIndividual IRI="#Triangle_Direct_Hint_Level4"/>
+        <Literal datatypeIRI="&xsd;boolean">false</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forShape"/>
+        <NamedIndividual IRI="#Triangle_Direct_Hint_Level4"/>
+        <NamedIndividual IRI="#Triangle"/>
+    </ObjectPropertyAssertion>
+    <ClassAssertion>
+        <Class IRI="#TriangleHint"/>
+        <NamedIndividual IRI="#Triangle_Error_ForgotHalf"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintText"/>
+        <NamedIndividual IRI="#Triangle_Error_ForgotHalf"/>
+        <Literal>I see you calculated base × height. That&apos;s the RECTANGLE formula! A triangle is HALF of that rectangle. Try dividing your answer by 2.</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintLevel"/>
+        <NamedIndividual IRI="#Triangle_Error_ForgotHalf"/>
+        <Literal datatypeIRI="&xsd;integer">1</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forProblemType"/>
+        <NamedIndividual IRI="#Triangle_Error_ForgotHalf"/>
+        <Literal>direct</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isErrorSpecific"/>
+        <NamedIndividual IRI="#Triangle_Error_ForgotHalf"/>
+        <Literal datatypeIRI="&xsd;boolean">true</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forShape"/>
+        <NamedIndividual IRI="#Triangle_Error_ForgotHalf"/>
+        <NamedIndividual IRI="#Triangle"/>
+    </ObjectPropertyAssertion>
+    <ClassAssertion>
+        <Class IRI="#TriangleHint"/>
+        <NamedIndividual IRI="#Triangle_Reverse_Hint_Level1"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintText"/>
+        <NamedIndividual IRI="#Triangle_Reverse_Hint_Level1"/>
+        <Literal>You know the area and one dimension. Think: what operation can &apos;undo&apos; the multiplication in the formula?</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintLevel"/>
+        <NamedIndividual IRI="#Triangle_Reverse_Hint_Level1"/>
+        <Literal datatypeIRI="&xsd;integer">1</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forProblemType"/>
+        <NamedIndividual IRI="#Triangle_Reverse_Hint_Level1"/>
+        <Literal>reverse</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isErrorSpecific"/>
+        <NamedIndividual IRI="#Triangle_Reverse_Hint_Level1"/>
+        <Literal datatypeIRI="&xsd;boolean">false</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forShape"/>
+        <NamedIndividual IRI="#Triangle_Reverse_Hint_Level1"/>
+        <NamedIndividual IRI="#Triangle"/>
+    </ObjectPropertyAssertion>
+    <ClassAssertion>
+        <Class IRI="#TriangleHint"/>
+        <NamedIndividual IRI="#Triangle_Reverse_Hint_Level2"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintText"/>
+        <NamedIndividual IRI="#Triangle_Reverse_Hint_Level2"/>
+        <Literal>Start with: Area = ½ × base × height. Rearrange to isolate the unknown dimension.</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintLevel"/>
+        <NamedIndividual IRI="#Triangle_Reverse_Hint_Level2"/>
+        <Literal datatypeIRI="&xsd;integer">2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forProblemType"/>
+        <NamedIndividual IRI="#Triangle_Reverse_Hint_Level2"/>
+        <Literal>reverse</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isErrorSpecific"/>
+        <NamedIndividual IRI="#Triangle_Reverse_Hint_Level2"/>
+        <Literal datatypeIRI="&xsd;boolean">false</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forShape"/>
+        <NamedIndividual IRI="#Triangle_Reverse_Hint_Level2"/>
+        <NamedIndividual IRI="#Triangle"/>
+    </ObjectPropertyAssertion>
+    <ClassAssertion>
+        <Class IRI="#TriangleHint"/>
+        <NamedIndividual IRI="#Triangle_Reverse_Hint_Level3"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintText"/>
+        <NamedIndividual IRI="#Triangle_Reverse_Hint_Level3"/>
+        <Literal>Substitute the known values and solve for the unknown.</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintLevel"/>
+        <NamedIndividual IRI="#Triangle_Reverse_Hint_Level3"/>
+        <Literal datatypeIRI="&xsd;integer">3</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forProblemType"/>
+        <NamedIndividual IRI="#Triangle_Reverse_Hint_Level3"/>
+        <Literal>reverse</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isErrorSpecific"/>
+        <NamedIndividual IRI="#Triangle_Reverse_Hint_Level3"/>
+        <Literal datatypeIRI="&xsd;boolean">false</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forShape"/>
+        <NamedIndividual IRI="#Triangle_Reverse_Hint_Level3"/>
+        <NamedIndividual IRI="#Triangle"/>
+    </ObjectPropertyAssertion>
+    <ClassAssertion>
+        <Class IRI="#TriangleHint"/>
+        <NamedIndividual IRI="#Triangle_Reverse_Hint_Level4"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintText"/>
+        <NamedIndividual IRI="#Triangle_Reverse_Hint_Level4"/>
+        <Literal>Complete solution: Rearrange formula, substitute values, and calculate.</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintLevel"/>
+        <NamedIndividual IRI="#Triangle_Reverse_Hint_Level4"/>
+        <Literal datatypeIRI="&xsd;integer">4</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forProblemType"/>
+        <NamedIndividual IRI="#Triangle_Reverse_Hint_Level4"/>
+        <Literal>reverse</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isErrorSpecific"/>
+        <NamedIndividual IRI="#Triangle_Reverse_Hint_Level4"/>
+        <Literal datatypeIRI="&xsd;boolean">false</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forShape"/>
+        <NamedIndividual IRI="#Triangle_Reverse_Hint_Level4"/>
+        <NamedIndividual IRI="#Triangle"/>
+    </ObjectPropertyAssertion>
+    <ClassAssertion>
+        <Class IRI="#CircleHint"/>
+        <NamedIndividual IRI="#Circle_Direct_Hint_Level1"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintText"/>
+        <NamedIndividual IRI="#Circle_Direct_Hint_Level1"/>
+        <Literal>You have the radius. Circles use the special number π (pi). Why do we SQUARE the radius?</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintLevel"/>
+        <NamedIndividual IRI="#Circle_Direct_Hint_Level1"/>
+        <Literal datatypeIRI="&xsd;integer">1</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forProblemType"/>
+        <NamedIndividual IRI="#Circle_Direct_Hint_Level1"/>
+        <Literal>direct</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isErrorSpecific"/>
+        <NamedIndividual IRI="#Circle_Direct_Hint_Level1"/>
+        <Literal datatypeIRI="&xsd;boolean">false</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forShape"/>
+        <NamedIndividual IRI="#Circle_Direct_Hint_Level1"/>
+        <NamedIndividual IRI="#Circle"/>
+    </ObjectPropertyAssertion>
+    <ClassAssertion>
+        <Class IRI="#CircleHint"/>
+        <NamedIndividual IRI="#Circle_Direct_Hint_Level2"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintText"/>
+        <NamedIndividual IRI="#Circle_Direct_Hint_Level2"/>
+        <Literal>When radius doubles, area multiplies by FOUR! That&apos;s why we square it. Then π converts that to actual area.</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintLevel"/>
+        <NamedIndividual IRI="#Circle_Direct_Hint_Level2"/>
+        <Literal datatypeIRI="&xsd;integer">2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forProblemType"/>
+        <NamedIndividual IRI="#Circle_Direct_Hint_Level2"/>
+        <Literal>direct</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isErrorSpecific"/>
+        <NamedIndividual IRI="#Circle_Direct_Hint_Level2"/>
+        <Literal datatypeIRI="&xsd;boolean">false</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forShape"/>
+        <NamedIndividual IRI="#Circle_Direct_Hint_Level2"/>
+        <NamedIndividual IRI="#Circle"/>
+    </ObjectPropertyAssertion>
+    <ClassAssertion>
+        <Class IRI="#CircleHint"/>
+        <NamedIndividual IRI="#Circle_Direct_Hint_Level3"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintText"/>
+        <NamedIndividual IRI="#Circle_Direct_Hint_Level3"/>
+        <Literal>Step 1: Square the radius. Step 2: Multiply by π (approximately 3.14159).</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintLevel"/>
+        <NamedIndividual IRI="#Circle_Direct_Hint_Level3"/>
+        <Literal datatypeIRI="&xsd;integer">3</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forProblemType"/>
+        <NamedIndividual IRI="#Circle_Direct_Hint_Level3"/>
+        <Literal>direct</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isErrorSpecific"/>
+        <NamedIndividual IRI="#Circle_Direct_Hint_Level3"/>
+        <Literal datatypeIRI="&xsd;boolean">false</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forShape"/>
+        <NamedIndividual IRI="#Circle_Direct_Hint_Level3"/>
+        <NamedIndividual IRI="#Circle"/>
+    </ObjectPropertyAssertion>
+    <ClassAssertion>
+        <Class IRI="#CircleHint"/>
+        <NamedIndividual IRI="#Circle_Direct_Hint_Level4"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintText"/>
+        <NamedIndividual IRI="#Circle_Direct_Hint_Level4"/>
+        <Literal>Complete solution: Area = π × r²</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintLevel"/>
+        <NamedIndividual IRI="#Circle_Direct_Hint_Level4"/>
+        <Literal datatypeIRI="&xsd;integer">4</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forProblemType"/>
+        <NamedIndividual IRI="#Circle_Direct_Hint_Level4"/>
+        <Literal>direct</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isErrorSpecific"/>
+        <NamedIndividual IRI="#Circle_Direct_Hint_Level4"/>
+        <Literal datatypeIRI="&xsd;boolean">false</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forShape"/>
+        <NamedIndividual IRI="#Circle_Direct_Hint_Level4"/>
+        <NamedIndividual IRI="#Circle"/>
+    </ObjectPropertyAssertion>
+    <ClassAssertion>
+        <Class IRI="#CircleHint"/>
+        <NamedIndividual IRI="#Circle_Error_ForgotPi"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintText"/>
+        <NamedIndividual IRI="#Circle_Error_ForgotPi"/>
+        <Literal>You squared the radius—good start! But circles always need π (pi ≈ 3.14159) in their area formula. Try multiplying by π.</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintLevel"/>
+        <NamedIndividual IRI="#Circle_Error_ForgotPi"/>
+        <Literal datatypeIRI="&xsd;integer">1</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forProblemType"/>
+        <NamedIndividual IRI="#Circle_Error_ForgotPi"/>
+        <Literal>direct</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isErrorSpecific"/>
+        <NamedIndividual IRI="#Circle_Error_ForgotPi"/>
+        <Literal datatypeIRI="&xsd;boolean">true</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forShape"/>
+        <NamedIndividual IRI="#Circle_Error_ForgotPi"/>
+        <NamedIndividual IRI="#Circle"/>
+    </ObjectPropertyAssertion>
+    <ClassAssertion>
+        <Class IRI="#CircleHint"/>
+        <NamedIndividual IRI="#Circle_Error_UsedDiameter"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintText"/>
+        <NamedIndividual IRI="#Circle_Error_UsedDiameter"/>
+        <Literal>Double-check whether you used radius or diameter. The formula needs RADIUS (center to edge), which is HALF the diameter.</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintLevel"/>
+        <NamedIndividual IRI="#Circle_Error_UsedDiameter"/>
+        <Literal datatypeIRI="&xsd;integer">1</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forProblemType"/>
+        <NamedIndividual IRI="#Circle_Error_UsedDiameter"/>
+        <Literal>direct</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isErrorSpecific"/>
+        <NamedIndividual IRI="#Circle_Error_UsedDiameter"/>
+        <Literal datatypeIRI="&xsd;boolean">true</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forShape"/>
+        <NamedIndividual IRI="#Circle_Error_UsedDiameter"/>
+        <NamedIndividual IRI="#Circle"/>
+    </ObjectPropertyAssertion>
+    <ClassAssertion>
+        <Class IRI="#CircleHint"/>
+        <NamedIndividual IRI="#Circle_Reverse_Hint_Level1"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintText"/>
+        <NamedIndividual IRI="#Circle_Reverse_Hint_Level1"/>
+        <Literal>You know the area and need radius. This requires REVERSING the formula. What operations undo squaring and multiplication?</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintLevel"/>
+        <NamedIndividual IRI="#Circle_Reverse_Hint_Level1"/>
+        <Literal datatypeIRI="&xsd;integer">1</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forProblemType"/>
+        <NamedIndividual IRI="#Circle_Reverse_Hint_Level1"/>
+        <Literal>reverse</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isErrorSpecific"/>
+        <NamedIndividual IRI="#Circle_Reverse_Hint_Level1"/>
+        <Literal datatypeIRI="&xsd;boolean">false</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forShape"/>
+        <NamedIndividual IRI="#Circle_Reverse_Hint_Level1"/>
+        <NamedIndividual IRI="#Circle"/>
+    </ObjectPropertyAssertion>
+    <ClassAssertion>
+        <Class IRI="#CircleHint"/>
+        <NamedIndividual IRI="#Circle_Reverse_Hint_Level2"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintText"/>
+        <NamedIndividual IRI="#Circle_Reverse_Hint_Level2"/>
+        <Literal>Start with: Area = π × r². Rearrange: r² = Area ÷ π, then r = √(Area ÷ π)</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintLevel"/>
+        <NamedIndividual IRI="#Circle_Reverse_Hint_Level2"/>
+        <Literal datatypeIRI="&xsd;integer">2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forProblemType"/>
+        <NamedIndividual IRI="#Circle_Reverse_Hint_Level2"/>
+        <Literal>reverse</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isErrorSpecific"/>
+        <NamedIndividual IRI="#Circle_Reverse_Hint_Level2"/>
+        <Literal datatypeIRI="&xsd;boolean">false</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forShape"/>
+        <NamedIndividual IRI="#Circle_Reverse_Hint_Level2"/>
+        <NamedIndividual IRI="#Circle"/>
+    </ObjectPropertyAssertion>
+    <ClassAssertion>
+        <Class IRI="#CircleHint"/>
+        <NamedIndividual IRI="#Circle_Reverse_Hint_Level3"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintText"/>
+        <NamedIndividual IRI="#Circle_Reverse_Hint_Level3"/>
+        <Literal>Divide the area by π, then take the square root.</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintLevel"/>
+        <NamedIndividual IRI="#Circle_Reverse_Hint_Level3"/>
+        <Literal datatypeIRI="&xsd;integer">3</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forProblemType"/>
+        <NamedIndividual IRI="#Circle_Reverse_Hint_Level3"/>
+        <Literal>reverse</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isErrorSpecific"/>
+        <NamedIndividual IRI="#Circle_Reverse_Hint_Level3"/>
+        <Literal datatypeIRI="&xsd;boolean">false</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forShape"/>
+        <NamedIndividual IRI="#Circle_Reverse_Hint_Level3"/>
+        <NamedIndividual IRI="#Circle"/>
+    </ObjectPropertyAssertion>
+    <ClassAssertion>
+        <Class IRI="#CircleHint"/>
+        <NamedIndividual IRI="#Circle_Reverse_Hint_Level4"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintText"/>
+        <NamedIndividual IRI="#Circle_Reverse_Hint_Level4"/>
+        <Literal>Complete solution: r = √(Area ÷ π)</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintLevel"/>
+        <NamedIndividual IRI="#Circle_Reverse_Hint_Level4"/>
+        <Literal datatypeIRI="&xsd;integer">4</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forProblemType"/>
+        <NamedIndividual IRI="#Circle_Reverse_Hint_Level4"/>
+        <Literal>reverse</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isErrorSpecific"/>
+        <NamedIndividual IRI="#Circle_Reverse_Hint_Level4"/>
+        <Literal datatypeIRI="&xsd;boolean">false</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forShape"/>
+        <NamedIndividual IRI="#Circle_Reverse_Hint_Level4"/>
+        <NamedIndividual IRI="#Circle"/>
+    </ObjectPropertyAssertion>
+    <ClassAssertion>
+        <Class IRI="#RectangleHint"/>
+        <NamedIndividual IRI="#Rectangle_Direct_Hint_Level1"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintText"/>
+        <NamedIndividual IRI="#Rectangle_Direct_Hint_Level1"/>
+        <Literal>Think about covering a floor with tiles. How many rows? How many tiles per row? What operation combines these?</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintLevel"/>
+        <NamedIndividual IRI="#Rectangle_Direct_Hint_Level1"/>
+        <Literal datatypeIRI="&xsd;integer">1</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forProblemType"/>
+        <NamedIndividual IRI="#Rectangle_Direct_Hint_Level1"/>
+        <Literal>direct</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isErrorSpecific"/>
+        <NamedIndividual IRI="#Rectangle_Direct_Hint_Level1"/>
+        <Literal datatypeIRI="&xsd;boolean">false</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forShape"/>
+        <NamedIndividual IRI="#Rectangle_Direct_Hint_Level1"/>
+        <NamedIndividual IRI="#Rectangle"/>
+    </ObjectPropertyAssertion>
+    <ClassAssertion>
+        <Class IRI="#RectangleHint"/>
+        <NamedIndividual IRI="#Rectangle_Direct_Hint_Level2"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintText"/>
+        <NamedIndividual IRI="#Rectangle_Direct_Hint_Level2"/>
+        <Literal>Area means &apos;space inside&apos;. A rectangle is like a grid: length × width gives you total squares!</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintLevel"/>
+        <NamedIndividual IRI="#Rectangle_Direct_Hint_Level2"/>
+        <Literal datatypeIRI="&xsd;integer">2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forProblemType"/>
+        <NamedIndividual IRI="#Rectangle_Direct_Hint_Level2"/>
+        <Literal>direct</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isErrorSpecific"/>
+        <NamedIndividual IRI="#Rectangle_Direct_Hint_Level2"/>
+        <Literal datatypeIRI="&xsd;boolean">false</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forShape"/>
+        <NamedIndividual IRI="#Rectangle_Direct_Hint_Level2"/>
+        <NamedIndividual IRI="#Rectangle"/>
+    </ObjectPropertyAssertion>
+    <ClassAssertion>
+        <Class IRI="#RectangleHint"/>
+        <NamedIndividual IRI="#Rectangle_Direct_Hint_Level3"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintText"/>
+        <NamedIndividual IRI="#Rectangle_Direct_Hint_Level3"/>
+        <Literal>Multiply length × width.</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintLevel"/>
+        <NamedIndividual IRI="#Rectangle_Direct_Hint_Level3"/>
+        <Literal datatypeIRI="&xsd;integer">3</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forProblemType"/>
+        <NamedIndividual IRI="#Rectangle_Direct_Hint_Level3"/>
+        <Literal>direct</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isErrorSpecific"/>
+        <NamedIndividual IRI="#Rectangle_Direct_Hint_Level3"/>
+        <Literal datatypeIRI="&xsd;boolean">false</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forShape"/>
+        <NamedIndividual IRI="#Rectangle_Direct_Hint_Level3"/>
+        <NamedIndividual IRI="#Rectangle"/>
+    </ObjectPropertyAssertion>
+    <ClassAssertion>
+        <Class IRI="#RectangleHint"/>
+        <NamedIndividual IRI="#Rectangle_Direct_Hint_Level4"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintText"/>
+        <NamedIndividual IRI="#Rectangle_Direct_Hint_Level4"/>
+        <Literal>Complete solution: Area = length × width</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintLevel"/>
+        <NamedIndividual IRI="#Rectangle_Direct_Hint_Level4"/>
+        <Literal datatypeIRI="&xsd;integer">4</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forProblemType"/>
+        <NamedIndividual IRI="#Rectangle_Direct_Hint_Level4"/>
+        <Literal>direct</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isErrorSpecific"/>
+        <NamedIndividual IRI="#Rectangle_Direct_Hint_Level4"/>
+        <Literal datatypeIRI="&xsd;boolean">false</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forShape"/>
+        <NamedIndividual IRI="#Rectangle_Direct_Hint_Level4"/>
+        <NamedIndividual IRI="#Rectangle"/>
+    </ObjectPropertyAssertion>
+    <ClassAssertion>
+        <Class IRI="#RectangleHint"/>
+        <NamedIndividual IRI="#Rectangle_Error_AddedInstead"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintText"/>
+        <NamedIndividual IRI="#Rectangle_Error_AddedInstead"/>
+        <Literal>You added length + width. But area needs MULTIPLICATION. Try multiplying them instead.</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintLevel"/>
+        <NamedIndividual IRI="#Rectangle_Error_AddedInstead"/>
+        <Literal datatypeIRI="&xsd;integer">1</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forProblemType"/>
+        <NamedIndividual IRI="#Rectangle_Error_AddedInstead"/>
+        <Literal>direct</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isErrorSpecific"/>
+        <NamedIndividual IRI="#Rectangle_Error_AddedInstead"/>
+        <Literal datatypeIRI="&xsd;boolean">true</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forShape"/>
+        <NamedIndividual IRI="#Rectangle_Error_AddedInstead"/>
+        <NamedIndividual IRI="#Rectangle"/>
+    </ObjectPropertyAssertion>
+    <ClassAssertion>
+        <Class IRI="#RectangleHint"/>
+        <NamedIndividual IRI="#Rectangle_Reverse_Hint_Level1"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintText"/>
+        <NamedIndividual IRI="#Rectangle_Reverse_Hint_Level1"/>
+        <Literal>You know area and one dimension. What operation isolates the unknown dimension?</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintLevel"/>
+        <NamedIndividual IRI="#Rectangle_Reverse_Hint_Level1"/>
+        <Literal datatypeIRI="&xsd;integer">1</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forProblemType"/>
+        <NamedIndividual IRI="#Rectangle_Reverse_Hint_Level1"/>
+        <Literal>reverse</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isErrorSpecific"/>
+        <NamedIndividual IRI="#Rectangle_Reverse_Hint_Level1"/>
+        <Literal datatypeIRI="&xsd;boolean">false</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forShape"/>
+        <NamedIndividual IRI="#Rectangle_Reverse_Hint_Level1"/>
+        <NamedIndividual IRI="#Rectangle"/>
+    </ObjectPropertyAssertion>
+    <ClassAssertion>
+        <Class IRI="#RectangleHint"/>
+        <NamedIndividual IRI="#Rectangle_Reverse_Hint_Level2"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintText"/>
+        <NamedIndividual IRI="#Rectangle_Reverse_Hint_Level2"/>
+        <Literal>Area = length × width. Rearrange to isolate the unknown.</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintLevel"/>
+        <NamedIndividual IRI="#Rectangle_Reverse_Hint_Level2"/>
+        <Literal datatypeIRI="&xsd;integer">2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forProblemType"/>
+        <NamedIndividual IRI="#Rectangle_Reverse_Hint_Level2"/>
+        <Literal>reverse</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isErrorSpecific"/>
+        <NamedIndividual IRI="#Rectangle_Reverse_Hint_Level2"/>
+        <Literal datatypeIRI="&xsd;boolean">false</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forShape"/>
+        <NamedIndividual IRI="#Rectangle_Reverse_Hint_Level2"/>
+        <NamedIndividual IRI="#Rectangle"/>
+    </ObjectPropertyAssertion>
+    <ClassAssertion>
+        <Class IRI="#RectangleHint"/>
+        <NamedIndividual IRI="#Rectangle_Reverse_Hint_Level3"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintText"/>
+        <NamedIndividual IRI="#Rectangle_Reverse_Hint_Level3"/>
+        <Literal>Divide the area by the known dimension.</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintLevel"/>
+        <NamedIndividual IRI="#Rectangle_Reverse_Hint_Level3"/>
+        <Literal datatypeIRI="&xsd;integer">3</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forProblemType"/>
+        <NamedIndividual IRI="#Rectangle_Reverse_Hint_Level3"/>
+        <Literal>reverse</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isErrorSpecific"/>
+        <NamedIndividual IRI="#Rectangle_Reverse_Hint_Level3"/>
+        <Literal datatypeIRI="&xsd;boolean">false</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forShape"/>
+        <NamedIndividual IRI="#Rectangle_Reverse_Hint_Level3"/>
+        <NamedIndividual IRI="#Rectangle"/>
+    </ObjectPropertyAssertion>
+    <ClassAssertion>
+        <Class IRI="#RectangleHint"/>
+        <NamedIndividual IRI="#Rectangle_Reverse_Hint_Level4"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintText"/>
+        <NamedIndividual IRI="#Rectangle_Reverse_Hint_Level4"/>
+        <Literal>Complete solution: unknown dimension = Area ÷ known dimension</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintLevel"/>
+        <NamedIndividual IRI="#Rectangle_Reverse_Hint_Level4"/>
+        <Literal datatypeIRI="&xsd;integer">4</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forProblemType"/>
+        <NamedIndividual IRI="#Rectangle_Reverse_Hint_Level4"/>
+        <Literal>reverse</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isErrorSpecific"/>
+        <NamedIndividual IRI="#Rectangle_Reverse_Hint_Level4"/>
+        <Literal datatypeIRI="&xsd;boolean">false</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forShape"/>
+        <NamedIndividual IRI="#Rectangle_Reverse_Hint_Level4"/>
+        <NamedIndividual IRI="#Rectangle"/>
+    </ObjectPropertyAssertion>
+    <ClassAssertion>
+        <Class IRI="#ParallelogramHint"/>
+        <NamedIndividual IRI="#Parallelogram_Direct_Hint_Level1"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintText"/>
+        <NamedIndividual IRI="#Parallelogram_Direct_Hint_Level1"/>
+        <Literal>You have base and height. Notice the slant? The SLANT doesn&apos;t affect the area!</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintLevel"/>
+        <NamedIndividual IRI="#Parallelogram_Direct_Hint_Level1"/>
+        <Literal datatypeIRI="&xsd;integer">1</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forProblemType"/>
+        <NamedIndividual IRI="#Parallelogram_Direct_Hint_Level1"/>
+        <Literal>direct</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isErrorSpecific"/>
+        <NamedIndividual IRI="#Parallelogram_Direct_Hint_Level1"/>
+        <Literal datatypeIRI="&xsd;boolean">false</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forShape"/>
+        <NamedIndividual IRI="#Parallelogram_Direct_Hint_Level1"/>
+        <NamedIndividual IRI="#Parallelogram"/>
+    </ObjectPropertyAssertion>
+    <ClassAssertion>
+        <Class IRI="#ParallelogramHint"/>
+        <NamedIndividual IRI="#Parallelogram_Direct_Hint_Level2"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintText"/>
+        <NamedIndividual IRI="#Parallelogram_Direct_Hint_Level2"/>
+        <Literal>Imagine &apos;pushing&apos; the parallelogram into a rectangle shape. The area doesn&apos;t change! Only base and HEIGHT matter.</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintLevel"/>
+        <NamedIndividual IRI="#Parallelogram_Direct_Hint_Level2"/>
+        <Literal datatypeIRI="&xsd;integer">2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forProblemType"/>
+        <NamedIndividual IRI="#Parallelogram_Direct_Hint_Level2"/>
+        <Literal>direct</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isErrorSpecific"/>
+        <NamedIndividual IRI="#Parallelogram_Direct_Hint_Level2"/>
+        <Literal datatypeIRI="&xsd;boolean">false</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forShape"/>
+        <NamedIndividual IRI="#Parallelogram_Direct_Hint_Level2"/>
+        <NamedIndividual IRI="#Parallelogram"/>
+    </ObjectPropertyAssertion>
+    <ClassAssertion>
+        <Class IRI="#ParallelogramHint"/>
+        <NamedIndividual IRI="#Parallelogram_Direct_Hint_Level3"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintText"/>
+        <NamedIndividual IRI="#Parallelogram_Direct_Hint_Level3"/>
+        <Literal>Multiply base × height (ignore the slant!).</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintLevel"/>
+        <NamedIndividual IRI="#Parallelogram_Direct_Hint_Level3"/>
+        <Literal datatypeIRI="&xsd;integer">3</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forProblemType"/>
+        <NamedIndividual IRI="#Parallelogram_Direct_Hint_Level3"/>
+        <Literal>direct</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isErrorSpecific"/>
+        <NamedIndividual IRI="#Parallelogram_Direct_Hint_Level3"/>
+        <Literal datatypeIRI="&xsd;boolean">false</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forShape"/>
+        <NamedIndividual IRI="#Parallelogram_Direct_Hint_Level3"/>
+        <NamedIndividual IRI="#Parallelogram"/>
+    </ObjectPropertyAssertion>
+    <ClassAssertion>
+        <Class IRI="#ParallelogramHint"/>
+        <NamedIndividual IRI="#Parallelogram_Direct_Hint_Level4"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintText"/>
+        <NamedIndividual IRI="#Parallelogram_Direct_Hint_Level4"/>
+        <Literal>Complete solution: Area = base × height</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintLevel"/>
+        <NamedIndividual IRI="#Parallelogram_Direct_Hint_Level4"/>
+        <Literal datatypeIRI="&xsd;integer">4</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forProblemType"/>
+        <NamedIndividual IRI="#Parallelogram_Direct_Hint_Level4"/>
+        <Literal>direct</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isErrorSpecific"/>
+        <NamedIndividual IRI="#Parallelogram_Direct_Hint_Level4"/>
+        <Literal datatypeIRI="&xsd;boolean">false</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forShape"/>
+        <NamedIndividual IRI="#Parallelogram_Direct_Hint_Level4"/>
+        <NamedIndividual IRI="#Parallelogram"/>
+    </ObjectPropertyAssertion>
+    <ClassAssertion>
+        <Class IRI="#ParallelogramHint"/>
+        <NamedIndividual IRI="#Parallelogram_Reverse_Hint_Level1"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintText"/>
+        <NamedIndividual IRI="#Parallelogram_Reverse_Hint_Level1"/>
+        <Literal>You know area and one dimension. How do you isolate the unknown?</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintLevel"/>
+        <NamedIndividual IRI="#Parallelogram_Reverse_Hint_Level1"/>
+        <Literal datatypeIRI="&xsd;integer">1</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forProblemType"/>
+        <NamedIndividual IRI="#Parallelogram_Reverse_Hint_Level1"/>
+        <Literal>reverse</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isErrorSpecific"/>
+        <NamedIndividual IRI="#Parallelogram_Reverse_Hint_Level1"/>
+        <Literal datatypeIRI="&xsd;boolean">false</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forShape"/>
+        <NamedIndividual IRI="#Parallelogram_Reverse_Hint_Level1"/>
+        <NamedIndividual IRI="#Parallelogram"/>
+    </ObjectPropertyAssertion>
+    <ClassAssertion>
+        <Class IRI="#ParallelogramHint"/>
+        <NamedIndividual IRI="#Parallelogram_Reverse_Hint_Level2"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintText"/>
+        <NamedIndividual IRI="#Parallelogram_Reverse_Hint_Level2"/>
+        <Literal>Area = base × height. Rearrange to solve for the unknown dimension.</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintLevel"/>
+        <NamedIndividual IRI="#Parallelogram_Reverse_Hint_Level2"/>
+        <Literal datatypeIRI="&xsd;integer">2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forProblemType"/>
+        <NamedIndividual IRI="#Parallelogram_Reverse_Hint_Level2"/>
+        <Literal>reverse</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isErrorSpecific"/>
+        <NamedIndividual IRI="#Parallelogram_Reverse_Hint_Level2"/>
+        <Literal datatypeIRI="&xsd;boolean">false</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forShape"/>
+        <NamedIndividual IRI="#Parallelogram_Reverse_Hint_Level2"/>
+        <NamedIndividual IRI="#Parallelogram"/>
+    </ObjectPropertyAssertion>
+    <ClassAssertion>
+        <Class IRI="#ParallelogramHint"/>
+        <NamedIndividual IRI="#Parallelogram_Reverse_Hint_Level3"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintText"/>
+        <NamedIndividual IRI="#Parallelogram_Reverse_Hint_Level3"/>
+        <Literal>Divide area by the known dimension.</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintLevel"/>
+        <NamedIndividual IRI="#Parallelogram_Reverse_Hint_Level3"/>
+        <Literal datatypeIRI="&xsd;integer">3</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forProblemType"/>
+        <NamedIndividual IRI="#Parallelogram_Reverse_Hint_Level3"/>
+        <Literal>reverse</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isErrorSpecific"/>
+        <NamedIndividual IRI="#Parallelogram_Reverse_Hint_Level3"/>
+        <Literal datatypeIRI="&xsd;boolean">false</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forShape"/>
+        <NamedIndividual IRI="#Parallelogram_Reverse_Hint_Level3"/>
+        <NamedIndividual IRI="#Parallelogram"/>
+    </ObjectPropertyAssertion>
+    <ClassAssertion>
+        <Class IRI="#ParallelogramHint"/>
+        <NamedIndividual IRI="#Parallelogram_Reverse_Hint_Level4"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintText"/>
+        <NamedIndividual IRI="#Parallelogram_Reverse_Hint_Level4"/>
+        <Literal>Complete solution: unknown = Area ÷ known dimension</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintLevel"/>
+        <NamedIndividual IRI="#Parallelogram_Reverse_Hint_Level4"/>
+        <Literal datatypeIRI="&xsd;integer">4</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forProblemType"/>
+        <NamedIndividual IRI="#Parallelogram_Reverse_Hint_Level4"/>
+        <Literal>reverse</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isErrorSpecific"/>
+        <NamedIndividual IRI="#Parallelogram_Reverse_Hint_Level4"/>
+        <Literal datatypeIRI="&xsd;boolean">false</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forShape"/>
+        <NamedIndividual IRI="#Parallelogram_Reverse_Hint_Level4"/>
+        <NamedIndividual IRI="#Parallelogram"/>
+    </ObjectPropertyAssertion>
+    <ClassAssertion>
+        <Class IRI="#TrapezoidHint"/>
+        <NamedIndividual IRI="#Trapezoid_Direct_Hint_Level1"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintText"/>
+        <NamedIndividual IRI="#Trapezoid_Direct_Hint_Level1"/>
+        <Literal>You have TWO parallel sides and height. Why do we need to find their AVERAGE?</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintLevel"/>
+        <NamedIndividual IRI="#Trapezoid_Direct_Hint_Level1"/>
+        <Literal datatypeIRI="&xsd;integer">1</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forProblemType"/>
+        <NamedIndividual IRI="#Trapezoid_Direct_Hint_Level1"/>
+        <Literal>direct</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isErrorSpecific"/>
+        <NamedIndividual IRI="#Trapezoid_Direct_Hint_Level1"/>
+        <Literal datatypeIRI="&xsd;boolean">false</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forShape"/>
+        <NamedIndividual IRI="#Trapezoid_Direct_Hint_Level1"/>
+        <NamedIndividual IRI="#Trapezoid"/>
+    </ObjectPropertyAssertion>
+    <ClassAssertion>
+        <Class IRI="#TrapezoidHint"/>
+        <NamedIndividual IRI="#Trapezoid_Direct_Hint_Level2"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintText"/>
+        <NamedIndividual IRI="#Trapezoid_Direct_Hint_Level2"/>
+        <Literal>A trapezoid is like a rectangle that&apos;s been &apos;squished&apos; on one side. The average of the parallel sides gives you the effective width.</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintLevel"/>
+        <NamedIndividual IRI="#Trapezoid_Direct_Hint_Level2"/>
+        <Literal datatypeIRI="&xsd;integer">2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forProblemType"/>
+        <NamedIndividual IRI="#Trapezoid_Direct_Hint_Level2"/>
+        <Literal>direct</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isErrorSpecific"/>
+        <NamedIndividual IRI="#Trapezoid_Direct_Hint_Level2"/>
+        <Literal datatypeIRI="&xsd;boolean">false</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forShape"/>
+        <NamedIndividual IRI="#Trapezoid_Direct_Hint_Level2"/>
+        <NamedIndividual IRI="#Trapezoid"/>
+    </ObjectPropertyAssertion>
+    <ClassAssertion>
+        <Class IRI="#TrapezoidHint"/>
+        <NamedIndividual IRI="#Trapezoid_Direct_Hint_Level3"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintText"/>
+        <NamedIndividual IRI="#Trapezoid_Direct_Hint_Level3"/>
+        <Literal>Step 1: Average the parallel sides. Step 2: Multiply by height.</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintLevel"/>
+        <NamedIndividual IRI="#Trapezoid_Direct_Hint_Level3"/>
+        <Literal datatypeIRI="&xsd;integer">3</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forProblemType"/>
+        <NamedIndividual IRI="#Trapezoid_Direct_Hint_Level3"/>
+        <Literal>direct</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isErrorSpecific"/>
+        <NamedIndividual IRI="#Trapezoid_Direct_Hint_Level3"/>
+        <Literal datatypeIRI="&xsd;boolean">false</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forShape"/>
+        <NamedIndividual IRI="#Trapezoid_Direct_Hint_Level3"/>
+        <NamedIndividual IRI="#Trapezoid"/>
+    </ObjectPropertyAssertion>
+    <ClassAssertion>
+        <Class IRI="#TrapezoidHint"/>
+        <NamedIndividual IRI="#Trapezoid_Direct_Hint_Level4"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintText"/>
+        <NamedIndividual IRI="#Trapezoid_Direct_Hint_Level4"/>
+        <Literal>Complete solution: Area = ½ × (a + b) × height</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintLevel"/>
+        <NamedIndividual IRI="#Trapezoid_Direct_Hint_Level4"/>
+        <Literal datatypeIRI="&xsd;integer">4</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forProblemType"/>
+        <NamedIndividual IRI="#Trapezoid_Direct_Hint_Level4"/>
+        <Literal>direct</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isErrorSpecific"/>
+        <NamedIndividual IRI="#Trapezoid_Direct_Hint_Level4"/>
+        <Literal datatypeIRI="&xsd;boolean">false</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forShape"/>
+        <NamedIndividual IRI="#Trapezoid_Direct_Hint_Level4"/>
+        <NamedIndividual IRI="#Trapezoid"/>
+    </ObjectPropertyAssertion>
+    <ClassAssertion>
+        <Class IRI="#TrapezoidHint"/>
+        <NamedIndividual IRI="#Trapezoid_Error_ForgotHalf"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintText"/>
+        <NamedIndividual IRI="#Trapezoid_Error_ForgotHalf"/>
+        <Literal>You multiplied (a + b) × height, but forgot to find the AVERAGE first. The formula has ½ in it!</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintLevel"/>
+        <NamedIndividual IRI="#Trapezoid_Error_ForgotHalf"/>
+        <Literal datatypeIRI="&xsd;integer">1</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forProblemType"/>
+        <NamedIndividual IRI="#Trapezoid_Error_ForgotHalf"/>
+        <Literal>direct</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isErrorSpecific"/>
+        <NamedIndividual IRI="#Trapezoid_Error_ForgotHalf"/>
+        <Literal datatypeIRI="&xsd;boolean">true</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forShape"/>
+        <NamedIndividual IRI="#Trapezoid_Error_ForgotHalf"/>
+        <NamedIndividual IRI="#Trapezoid"/>
+    </ObjectPropertyAssertion>
+    <ClassAssertion>
+        <Class IRI="#TrapezoidHint"/>
+        <NamedIndividual IRI="#Trapezoid_Reverse_Hint_Level1"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintText"/>
+        <NamedIndividual IRI="#Trapezoid_Reverse_Hint_Level1"/>
+        <Literal>You know area and both parallel sides. How do you rearrange the trapezoid formula?</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintLevel"/>
+        <NamedIndividual IRI="#Trapezoid_Reverse_Hint_Level1"/>
+        <Literal datatypeIRI="&xsd;integer">1</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forProblemType"/>
+        <NamedIndividual IRI="#Trapezoid_Reverse_Hint_Level1"/>
+        <Literal>reverse</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isErrorSpecific"/>
+        <NamedIndividual IRI="#Trapezoid_Reverse_Hint_Level1"/>
+        <Literal datatypeIRI="&xsd;boolean">false</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forShape"/>
+        <NamedIndividual IRI="#Trapezoid_Reverse_Hint_Level1"/>
+        <NamedIndividual IRI="#Trapezoid"/>
+    </ObjectPropertyAssertion>
+    <ClassAssertion>
+        <Class IRI="#TrapezoidHint"/>
+        <NamedIndividual IRI="#Trapezoid_Reverse_Hint_Level2"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintText"/>
+        <NamedIndividual IRI="#Trapezoid_Reverse_Hint_Level2"/>
+        <Literal>Area = ½ × (a + b) × height. Rearrange: height = (2 × Area) ÷ (a + b)</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintLevel"/>
+        <NamedIndividual IRI="#Trapezoid_Reverse_Hint_Level2"/>
+        <Literal datatypeIRI="&xsd;integer">2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forProblemType"/>
+        <NamedIndividual IRI="#Trapezoid_Reverse_Hint_Level2"/>
+        <Literal>reverse</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isErrorSpecific"/>
+        <NamedIndividual IRI="#Trapezoid_Reverse_Hint_Level2"/>
+        <Literal datatypeIRI="&xsd;boolean">false</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forShape"/>
+        <NamedIndividual IRI="#Trapezoid_Reverse_Hint_Level2"/>
+        <NamedIndividual IRI="#Trapezoid"/>
+    </ObjectPropertyAssertion>
+    <ClassAssertion>
+        <Class IRI="#TrapezoidHint"/>
+        <NamedIndividual IRI="#Trapezoid_Reverse_Hint_Level3"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintText"/>
+        <NamedIndividual IRI="#Trapezoid_Reverse_Hint_Level3"/>
+        <Literal>Substitute the values and calculate.</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintLevel"/>
+        <NamedIndividual IRI="#Trapezoid_Reverse_Hint_Level3"/>
+        <Literal datatypeIRI="&xsd;integer">3</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forProblemType"/>
+        <NamedIndividual IRI="#Trapezoid_Reverse_Hint_Level3"/>
+        <Literal>reverse</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isErrorSpecific"/>
+        <NamedIndividual IRI="#Trapezoid_Reverse_Hint_Level3"/>
+        <Literal datatypeIRI="&xsd;boolean">false</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forShape"/>
+        <NamedIndividual IRI="#Trapezoid_Reverse_Hint_Level3"/>
+        <NamedIndividual IRI="#Trapezoid"/>
+    </ObjectPropertyAssertion>
+    <ClassAssertion>
+        <Class IRI="#TrapezoidHint"/>
+        <NamedIndividual IRI="#Trapezoid_Reverse_Hint_Level4"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintText"/>
+        <NamedIndividual IRI="#Trapezoid_Reverse_Hint_Level4"/>
+        <Literal>Complete solution: height = (2 × Area) ÷ (a + b)</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintLevel"/>
+        <NamedIndividual IRI="#Trapezoid_Reverse_Hint_Level4"/>
+        <Literal datatypeIRI="&xsd;integer">4</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forProblemType"/>
+        <NamedIndividual IRI="#Trapezoid_Reverse_Hint_Level4"/>
+        <Literal>reverse</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isErrorSpecific"/>
+        <NamedIndividual IRI="#Trapezoid_Reverse_Hint_Level4"/>
+        <Literal datatypeIRI="&xsd;boolean">false</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forShape"/>
+        <NamedIndividual IRI="#Trapezoid_Reverse_Hint_Level4"/>
+        <NamedIndividual IRI="#Trapezoid"/>
+    </ObjectPropertyAssertion>
+    <ClassAssertion>
+        <Class IRI="#RhombusHint"/>
+        <NamedIndividual IRI="#Rhombus_Direct_Hint_Level1"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintText"/>
+        <NamedIndividual IRI="#Rhombus_Direct_Hint_Level1"/>
+        <Literal>You have two diagonals that cross in the middle. Think about how they divide the rhombus.</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintLevel"/>
+        <NamedIndividual IRI="#Rhombus_Direct_Hint_Level1"/>
+        <Literal datatypeIRI="&xsd;integer">1</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forProblemType"/>
+        <NamedIndividual IRI="#Rhombus_Direct_Hint_Level1"/>
+        <Literal>direct</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isErrorSpecific"/>
+        <NamedIndividual IRI="#Rhombus_Direct_Hint_Level1"/>
+        <Literal datatypeIRI="&xsd;boolean">false</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forShape"/>
+        <NamedIndividual IRI="#Rhombus_Direct_Hint_Level1"/>
+        <NamedIndividual IRI="#Rhombus"/>
+    </ObjectPropertyAssertion>
+    <ClassAssertion>
+        <Class IRI="#RhombusHint"/>
+        <NamedIndividual IRI="#Rhombus_Direct_Hint_Level2"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintText"/>
+        <NamedIndividual IRI="#Rhombus_Direct_Hint_Level2"/>
+        <Literal>The diagonals split the rhombus into 4 identical triangles. Multiplying the diagonals gives you DOUBLE the area, so we divide by 2!</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintLevel"/>
+        <NamedIndividual IRI="#Rhombus_Direct_Hint_Level2"/>
+        <Literal datatypeIRI="&xsd;integer">2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forProblemType"/>
+        <NamedIndividual IRI="#Rhombus_Direct_Hint_Level2"/>
+        <Literal>direct</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isErrorSpecific"/>
+        <NamedIndividual IRI="#Rhombus_Direct_Hint_Level2"/>
+        <Literal datatypeIRI="&xsd;boolean">false</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forShape"/>
+        <NamedIndividual IRI="#Rhombus_Direct_Hint_Level2"/>
+        <NamedIndividual IRI="#Rhombus"/>
+    </ObjectPropertyAssertion>
+    <ClassAssertion>
+        <Class IRI="#RhombusHint"/>
+        <NamedIndividual IRI="#Rhombus_Direct_Hint_Level3"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintText"/>
+        <NamedIndividual IRI="#Rhombus_Direct_Hint_Level3"/>
+        <Literal>Step 1: Multiply the diagonals. Step 2: Divide by 2.</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintLevel"/>
+        <NamedIndividual IRI="#Rhombus_Direct_Hint_Level3"/>
+        <Literal datatypeIRI="&xsd;integer">3</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forProblemType"/>
+        <NamedIndividual IRI="#Rhombus_Direct_Hint_Level3"/>
+        <Literal>direct</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isErrorSpecific"/>
+        <NamedIndividual IRI="#Rhombus_Direct_Hint_Level3"/>
+        <Literal datatypeIRI="&xsd;boolean">false</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forShape"/>
+        <NamedIndividual IRI="#Rhombus_Direct_Hint_Level3"/>
+        <NamedIndividual IRI="#Rhombus"/>
+    </ObjectPropertyAssertion>
+    <ClassAssertion>
+        <Class IRI="#RhombusHint"/>
+        <NamedIndividual IRI="#Rhombus_Direct_Hint_Level4"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintText"/>
+        <NamedIndividual IRI="#Rhombus_Direct_Hint_Level4"/>
+        <Literal>Complete solution: Area = ½ × diagonal1 × diagonal2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintLevel"/>
+        <NamedIndividual IRI="#Rhombus_Direct_Hint_Level4"/>
+        <Literal datatypeIRI="&xsd;integer">4</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forProblemType"/>
+        <NamedIndividual IRI="#Rhombus_Direct_Hint_Level4"/>
+        <Literal>direct</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isErrorSpecific"/>
+        <NamedIndividual IRI="#Rhombus_Direct_Hint_Level4"/>
+        <Literal datatypeIRI="&xsd;boolean">false</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forShape"/>
+        <NamedIndividual IRI="#Rhombus_Direct_Hint_Level4"/>
+        <NamedIndividual IRI="#Rhombus"/>
+    </ObjectPropertyAssertion>
+    <ClassAssertion>
+        <Class IRI="#RhombusHint"/>
+        <NamedIndividual IRI="#Rhombus_Error_ForgotHalf"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintText"/>
+        <NamedIndividual IRI="#Rhombus_Error_ForgotHalf"/>
+        <Literal>You multiplied the diagonals, but forgot the ½! Correct formula: Area = ½ × diagonal1 × diagonal2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintLevel"/>
+        <NamedIndividual IRI="#Rhombus_Error_ForgotHalf"/>
+        <Literal datatypeIRI="&xsd;integer">1</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forProblemType"/>
+        <NamedIndividual IRI="#Rhombus_Error_ForgotHalf"/>
+        <Literal>direct</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isErrorSpecific"/>
+        <NamedIndividual IRI="#Rhombus_Error_ForgotHalf"/>
+        <Literal datatypeIRI="&xsd;boolean">true</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forShape"/>
+        <NamedIndividual IRI="#Rhombus_Error_ForgotHalf"/>
+        <NamedIndividual IRI="#Rhombus"/>
+    </ObjectPropertyAssertion>
+    <ClassAssertion>
+        <Class IRI="#RhombusHint"/>
+        <NamedIndividual IRI="#Rhombus_Reverse_Hint_Level1"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintText"/>
+        <NamedIndividual IRI="#Rhombus_Reverse_Hint_Level1"/>
+        <Literal>You know area and one diagonal. How do you rearrange the formula?</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintLevel"/>
+        <NamedIndividual IRI="#Rhombus_Reverse_Hint_Level1"/>
+        <Literal datatypeIRI="&xsd;integer">1</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forProblemType"/>
+        <NamedIndividual IRI="#Rhombus_Reverse_Hint_Level1"/>
+        <Literal>reverse</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isErrorSpecific"/>
+        <NamedIndividual IRI="#Rhombus_Reverse_Hint_Level1"/>
+        <Literal datatypeIRI="&xsd;boolean">false</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forShape"/>
+        <NamedIndividual IRI="#Rhombus_Reverse_Hint_Level1"/>
+        <NamedIndividual IRI="#Rhombus"/>
+    </ObjectPropertyAssertion>
+    <ClassAssertion>
+        <Class IRI="#RhombusHint"/>
+        <NamedIndividual IRI="#Rhombus_Reverse_Hint_Level2"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintText"/>
+        <NamedIndividual IRI="#Rhombus_Reverse_Hint_Level2"/>
+        <Literal>Area = ½ × d1 × d2. Rearrange: unknown diagonal = (2 × Area) ÷ known diagonal</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintLevel"/>
+        <NamedIndividual IRI="#Rhombus_Reverse_Hint_Level2"/>
+        <Literal datatypeIRI="&xsd;integer">2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forProblemType"/>
+        <NamedIndividual IRI="#Rhombus_Reverse_Hint_Level2"/>
+        <Literal>reverse</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isErrorSpecific"/>
+        <NamedIndividual IRI="#Rhombus_Reverse_Hint_Level2"/>
+        <Literal datatypeIRI="&xsd;boolean">false</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forShape"/>
+        <NamedIndividual IRI="#Rhombus_Reverse_Hint_Level2"/>
+        <NamedIndividual IRI="#Rhombus"/>
+    </ObjectPropertyAssertion>
+    <ClassAssertion>
+        <Class IRI="#RhombusHint"/>
+        <NamedIndividual IRI="#Rhombus_Reverse_Hint_Level3"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintText"/>
+        <NamedIndividual IRI="#Rhombus_Reverse_Hint_Level3"/>
+        <Literal>Multiply area by 2, then divide by the known diagonal.</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintLevel"/>
+        <NamedIndividual IRI="#Rhombus_Reverse_Hint_Level3"/>
+        <Literal datatypeIRI="&xsd;integer">3</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forProblemType"/>
+        <NamedIndividual IRI="#Rhombus_Reverse_Hint_Level3"/>
+        <Literal>reverse</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isErrorSpecific"/>
+        <NamedIndividual IRI="#Rhombus_Reverse_Hint_Level3"/>
+        <Literal datatypeIRI="&xsd;boolean">false</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forShape"/>
+        <NamedIndividual IRI="#Rhombus_Reverse_Hint_Level3"/>
+        <NamedIndividual IRI="#Rhombus"/>
+    </ObjectPropertyAssertion>
+    <ClassAssertion>
+        <Class IRI="#RhombusHint"/>
+        <NamedIndividual IRI="#Rhombus_Reverse_Hint_Level4"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintText"/>
+        <NamedIndividual IRI="#Rhombus_Reverse_Hint_Level4"/>
+        <Literal>Complete solution: d2 = (2 × Area) ÷ d1</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hintLevel"/>
+        <NamedIndividual IRI="#Rhombus_Reverse_Hint_Level4"/>
+        <Literal datatypeIRI="&xsd;integer">4</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forProblemType"/>
+        <NamedIndividual IRI="#Rhombus_Reverse_Hint_Level4"/>
+        <Literal>reverse</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isErrorSpecific"/>
+        <NamedIndividual IRI="#Rhombus_Reverse_Hint_Level4"/>
+        <Literal datatypeIRI="&xsd;boolean">false</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forShape"/>
+        <NamedIndividual IRI="#Rhombus_Reverse_Hint_Level4"/>
+        <NamedIndividual IRI="#Rhombus"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasDifficultyLevel"/>
+        <Class IRI="#Problem"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasFormula"/>
+        <Class IRI="#GeometricShape"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#involvesShape"/>
+        <Class IRI="#Problem"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#teachesConcept"/>
+        <Class IRI="#Problem"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasDifficultyLevel"/>
+        <Class IRI="#DifficultyLevel"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasFormula"/>
+        <Class IRI="#Formula"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#involvesShape"/>
+        <Class IRI="#GeometricShape"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#teachesConcept"/>
+        <Class IRI="#LearningConcept"/>
+    </ObjectPropertyRange>
+    <DataPropertyDomain>
+        <DataProperty IRI="#formulaExpression"/>
+        <Class IRI="#Formula"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hintText"/>
+        <Class IRI="#Problem"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#numberOfDimensions"/>
+        <Class IRI="#GeometricShape"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#shapeName"/>
+        <Class IRI="#GeometricShape"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#description"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#formulaExpression"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hintText"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#numberOfDimensions"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#shapeName"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Circle</IRI>
+        <Literal datatypeIRI="&rdf;PlainLiteral">A shape with all points equidistant from center</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#DifficultyLevel</IRI>
+        <Literal datatypeIRI="&rdf;PlainLiteral">Difficulty levels for problems</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Formula</IRI>
+        <Literal datatypeIRI="&rdf;PlainLiteral">Mathematical formulas for calculating areas</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#GeometricShape</IRI>
+        <Literal datatypeIRI="&rdf;PlainLiteral">Abstract parent class for all geometric shapes</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#LearningConcept</IRI>
+        <Literal datatypeIRI="&rdf;PlainLiteral">Educational concepts taught by the system</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Parallelogram</IRI>
+        <Literal datatypeIRI="&rdf;PlainLiteral">A quadrilateral with opposite sides parallel and equal</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#ParallelogramShape</IRI>
+        <Literal datatypeIRI="&rdf;PlainLiteral">A quadrilateral with one pair of parallel sides (also called trapezium)</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Problem</IRI>
+        <Literal datatypeIRI="&rdf;PlainLiteral">Practice problems for students</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Rectangle</IRI>
+        <Literal datatypeIRI="&rdf;PlainLiteral">A quadrilateral with four right angles</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Square</IRI>
+        <Literal datatypeIRI="&rdf;PlainLiteral">A rectangle with all sides equal</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Triangle</IRI>
+        <Literal datatypeIRI="&rdf;PlainLiteral">A polygon with three edges and three vertices</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#TriangleShape</IRI>
+        <Literal datatypeIRI="&rdf;PlainLiteral">A quadrilateral with all four sides equal and diagonals perpendicular to each other</Literal>
+    </AnnotationAssertion>
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 3.4.2) http://owlapi.sourceforge.net -->
+
